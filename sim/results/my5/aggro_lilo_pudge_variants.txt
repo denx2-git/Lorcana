@@ -1,0 +1,4 @@
+A0.txt 今の環境（重み付け）55.1 es_antisong1:43 es_antisong2:43 ae_royal_ccq:51 my_dog_b3:32 ar-sugar:81 my_sugar_m4:65 rs-basil:63 rs-inkrunner:74 amr-evasive:58 as_song_ccq:73 wife_song:73
+A1.txt 今の環境（重み付け）57.6 es_antisong1:47 es_antisong2:50 ae_royal_ccq:56 my_dog_b3:38 ar-sugar:85 my_sugar_m4:66 rs-basil:62 rs-inkrunner:64 amr-evasive:60 as_song_ccq:73 wife_song:67
+A2.txt 今の環境（重み付け）57.6 es_antisong1:46 es_antisong2:48 ae_royal_ccq:57 my_dog_b3:37 ar-sugar:85 my_sugar_m4:66 rs-basil:64 rs-inkrunner:67 amr-evasive:59 as_song_ccq:71 wife_song:63
+A3.txt 今の環境（重み付け）56.7 es_antisong1:45 es_antisong2:45 ae_royal_ccq:46 my_dog_b3:36 ar-sugar:84 my_sugar_m4:63 rs-basil:71 rs-inkrunner:78 amr-evasive:59 as_song_ccq:72 wife_song:70

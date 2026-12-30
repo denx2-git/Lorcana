@@ -1386,3 +1386,24 @@ DECKS["es_antisong2"] = {"name": "緑鋼ソング対策（エリノア・ガエ�
 3 Shere Khan - Opportunistic Tycoon
 """}
 CONFIG["es_antisong2"] = CONFIG["anti_song"]
+DECKS["my_aggro_lilo"] = {"name": "黄鋼アグロ（カルホーン版＋リロ雪・パッジ）", "pair": "amber,steel", "source": "世界選手権の黄鋼アグロを参考に改良（今の環境55.1%→57.6%）", "list_text": """
+4 Stitch - Protector of Frogs
+4 Mickey Mouse - Best in Town
+3 Lilo - Bundled Up
+2 Rex - Protective Dinosaur
+2 Monterey Jack - Hypnotized by Cheese
+2 Pocahontas - Guiding the Tribe
+4 Mike Wazowski - Heroic Climber
+4 Grandmother Willow - Ancient Advisor
+2 Keep the Ancient Ways
+3 Flash - Efficient Clerk
+4 Toulouse - Rough and Tumble
+4 Strength of a Raging Fire
+4 Pete - Games Referee
+2 Woolter & Jesse - Bellwether's Henchmen
+4 Lilo & Stitch - Fun-Loving Friends
+4 Calhoun - Marine Sergeant
+4 Lilo - Snow Artist
+4 Pudge - Controls the Weather
+"""}
+CONFIG["my_aggro_lilo"] = CONFIG["my_aggro_calhoun"]
