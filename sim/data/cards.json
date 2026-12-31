@@ -6362,5 +6362,49 @@
    "amber",
    "emerald"
   ]
+ },
+ "Bagheera - Guardian Jaguar": {
+  "jp": "バギーラ - 守護の黒ヒョウ",
+  "cost": 5,
+  "inkable": true,
+  "types": [
+   "Character"
+  ],
+  "str": 4,
+  "wp": 3,
+  "lore": 2,
+  "move": null,
+  "classes": [
+   "Storyborn",
+   "Ally"
+  ],
+  "text": "Bodyguard (This character may enter play exerted. An opposing character who challenges one of your characters must choose one with Bodyguard if able.) / YOU MUST BE BRAVE When this character is banished during an opponent's turn, deal 2 damage to each opposing character.",
+  "set": "7",
+  "num": "198",
+  "ink": [
+   "steel"
+  ]
+ },
+ "Bagheera - Cautious Explorer": {
+  "jp": "バギーラ - 慎重な探検家",
+  "cost": 3,
+  "inkable": true,
+  "types": [
+   "Character"
+  ],
+  "str": 4,
+  "wp": 4,
+  "lore": 1,
+  "move": null,
+  "classes": [
+   "Storyborn",
+   "Ally"
+  ],
+  "text": "",
+  "set": "10",
+  "num": "12",
+  "ink": [
+   "amber"
+  ]
  }
 }

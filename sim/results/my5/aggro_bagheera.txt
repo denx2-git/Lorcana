@@ -1,0 +1,4 @@
+my_aggro_calhoun N1m.txt 今の環境（重み付け）58.0 ss_aggro_boston:46 ss_ink_soraya:61 es_antisong1:49 es_antisong2:51 ae_royal_ccq:59 my_dog_b3:42 ar-sugar:86 my_sugar_m4:68 rs-basil:63 rs-inkrunner:72 amr-evasive:56
+my_aggro_calhoun G_W.txt 今の環境（重み付け）57.1 ss_aggro_boston:44 ss_ink_soraya:66 es_antisong1:47 es_antisong2:50 ae_royal_ccq:57 my_dog_b3:41 ar-sugar:87 my_sugar_m4:65 rs-basil:63 rs-inkrunner:67 amr-evasive:54
+my_aggro_calhoun G_L.txt 今の環境（重み付け）54.5 ss_aggro_boston:41 ss_ink_soraya:59 es_antisong1:45 es_antisong2:46 ae_royal_ccq:53 my_dog_b3:40 ar-sugar:84 my_sugar_m4:65 rs-basil:66 rs-inkrunner:66 amr-evasive:52
+my_aggro_calhoun C_W.txt 今の環境（重み付け）56.5 ss_aggro_boston:45 ss_ink_soraya:65 es_antisong1:45 es_antisong2:48 ae_royal_ccq:57 my_dog_b3:41 ar-sugar:84 my_sugar_m4:66 rs-basil:64 rs-inkrunner:67 amr-evasive:52

@@ -1633,6 +1633,9 @@ def replace_banish(g, x):
 def on_banished(g, x, by_challenge):
     p = g.players[x.owner]
     n = x.card.name
+    if n == "Bagheera - Guardian Jaguar" and g.active != x.owner:
+        for y in list(g.opp(p).chars()):
+            g.deal(y, 2)
     if x.card.kind == "char" and g.active != x.owner:
         for _ in [y for y in p.chars() if y.card.name == "Tramp - Dapper Rascal" and y is not x]:
             g.draw(p)
