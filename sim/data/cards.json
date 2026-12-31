@@ -6339,5 +6339,28 @@
   "ink": [
    "steel"
   ]
+ },
+ "Tramp - Dapper Rascal": {
+  "jp": "トランプ - ちょいワル犬",
+  "cost": 6,
+  "inkable": true,
+  "types": [
+   "Character"
+  ],
+  "str": 2,
+  "wp": 8,
+  "lore": 2,
+  "move": null,
+  "classes": [
+   "Floodborn",
+   "Hero"
+  ],
+  "text": "Shift 4 (You may pay 4 {I} to play this on top of one of your characters named Tramp.) / PLAY IT COOL During an opponent's turn, whenever one of your characters is banished, you may draw a card.",
+  "set": "8",
+  "num": "22",
+  "ink": [
+   "amber",
+   "emerald"
+  ]
  }
 }

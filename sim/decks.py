@@ -1470,3 +1470,23 @@ DECKS["my_aggro_dale"] = {"name": "黄鋼アグロ（リロ雪・パッジ・デ
 2 Dale - Ready for His Shot
 """}
 CONFIG["my_aggro_dale"] = CONFIG["my_aggro_calhoun"]
+DECKS["my_aggro_dale4"] = {"name": "黄鋼アグロ（リロ雪・パッジ・デール4）", "pair": "amber,steel", "source": "デール0〜4枚の比較で最良（58.4%）", "list_text": """
+4 Stitch - Protector of Frogs
+4 Mickey Mouse - Best in Town
+3 Lilo - Bundled Up
+2 Monterey Jack - Hypnotized by Cheese
+4 Mike Wazowski - Heroic Climber
+4 Grandmother Willow - Ancient Advisor
+2 Keep the Ancient Ways
+3 Flash - Efficient Clerk
+4 Toulouse - Rough and Tumble
+4 Strength of a Raging Fire
+4 Pete - Games Referee
+2 Woolter & Jesse - Bellwether's Henchmen
+4 Lilo & Stitch - Fun-Loving Friends
+4 Calhoun - Marine Sergeant
+4 Lilo - Snow Artist
+4 Pudge - Controls the Weather
+4 Dale - Ready for His Shot
+"""}
+CONFIG["my_aggro_dale4"] = CONFIG["my_aggro_calhoun"]
