@@ -530,6 +530,7 @@ TARGETS = {
     "Strength of a Raging Fire": _opp_chars(),
     "And Then Along Came Zeus": _opp_chars_locs,
     "Brawl": _opp_chars(lambda g, x: g.char_str(x) <= 2),
+    "Three Arrows": _opp_chars(),
     "Teeth and Ambitions": _opp_chars(),
     "Hide Away": _opp_items_locs,
     "Sabotage": _opp_items_locs,
@@ -590,6 +591,8 @@ def target_options(g, p, card):
 
 def resolve_spell(g, p, card, target, extra):
     o = g.opp(p)
+    if any(y.card.name == "Merida - Formidable Archer" for y in p.chars()):
+        p.t["_merida"] = {y.uid: y.damage for y in o.chars()}
     n = card.name
     t = g.find(target) if target is not None else None
     if t is not None and t.owner != p.pid and t.card.vanish:
@@ -758,6 +761,13 @@ def resolve_spell(g, p, card, target, extra):
             c = max(cs, key=lambda c: (c.cost <= p.ink + 1, c.cost))
             p.discard.remove(c)
             p.hand.append(c)
+    elif n == "Three Arrows":
+        if t:
+            g.deal(t, 2)
+        rest = [y for y in o.chars() if y is not t and (not y.card.ward)]
+        if rest:
+            y = min(rest, key=lambda y: (y.left(), -threat(g, y)))
+            g.deal(y, 1)
     elif n == "Under the Sea":
         for x in list(o.chars()):
             if g.char_str(x) <= 2:
@@ -811,6 +821,11 @@ def resolve_spell(g, p, card, target, extra):
 
 
 def after_spell(g, p, card, singers):
+    snap = p.t.pop("_merida", None)
+    if snap is not None:
+        for y in list(g.opp(p).chars()):
+            if y.uid in snap and y.damage > snap[y.uid]:
+                g.deal(y, 2)
     if card.is_song:
         for x in [y for y in p.chars() if y.card.name == "Ariel - Sonic Warrior"]:
             if p.ink_free() >= 2:
@@ -968,6 +983,11 @@ def on_play_char(g, p, x, target, extra):
             if t2 is not None and (t2.card.cost >= 2 or threat(g, t2) >= 2.0):
                 p.pay(2)
                 g.leave_play(t2, "hand")
+    elif n == "Merida - Formidable Archer":
+        ta = [c for c in p.discard if c.name == "Three Arrows"]
+        if ta:
+            p.discard.remove(ta[0])
+            p.hand.append(ta[0])
     elif n == "Lenny - Toy Binoculars":
         opp_discard_choice(g, p, o, lambda c: c.kind == "action")
     elif n == "Madam Mim - Fox":
@@ -1232,6 +1252,25 @@ def quackerjack(g, p):
 
 
 def after_char_played(g, p, x):
+    o = g.opp(p)
+    if "Princess" in x.card.classes:
+        p.t["princess_played"] = True
+    if x.card.name == "Angela - Night Warrior":
+        own = [y for y in p.chars()]
+        if own:
+            y = max(own, key=lambda y: threat(g, y))
+            y.flags["challenger"] = y.flags.get("challenger", 0) + 2
+            y.flags["resist_tmp"] = y.flags.get("resist_tmp", 0) + 2
+    if x.card.name == "Tinker Bell - Giant Fairy":
+        for y in list(o.chars()):
+            g.deal(y, 1)
+    rq = [it for it in p.items() if it.card.name == "The Robot Queen"]
+    if rq and p.ink_free() >= 1:
+        t = best_opp(g, p, lambda y: y.left() <= 2)
+        if t is not None:
+            p.pay(1)
+            g.banish(rq[0])
+            g.deal(t, 2)
     if x.card.cost <= 2 and x in p.perms and not x.exerted:
         stars = sum(1 for y in p.chars() if y.card.name == "Stitch - Rock Star" and y is not x)
         if stars:
@@ -1260,6 +1299,8 @@ def mike_reveal(g, p):
 
 
 def on_play_perm(g, p, x, target, extra):
+    if x.card.name == "Fortisphere":
+        g.draw(p)
     if x.card.name == "Speaker Stack":
         for y in p.chars():
             if y.card.singer:
@@ -1664,6 +1705,10 @@ def on_quest(g, p, x):
     o = g.opp(p)
     p.t["quested"] = True
     n = x.card.name
+    if n == "Alice - Savvy Sailor":
+        others = [y for y in p.chars() if y is not x and not y.exerted and not y.dry]
+        if others:
+            max(others, key=lambda y: g.char_lore(y)).tmp_lore += 1
     belle_exerted(g, p, x)
     if x.loc is not None and "Super" in x.card.classes and not p.t.get("institute"):
         loc = g.find(x.loc)
@@ -1806,6 +1851,18 @@ def start_of_turn_post(g, p):
 
 def end_of_turn(g, p):
     o = g.opp(p)
+    if p.t.get("princess_played") and p.hand and any(y.card.name == "Cinderella - Dream Come True" for y in p.chars()):
+        c = p.policy.ink_choice(g, p, any_card=True) or p.hand[0]
+        p.hand.remove(c)
+        g.put_card_in_inkwell(p, c, exerted=False)
+        g.draw(p)
+    angela = any(y.card.name == "Angela - Night Warrior" for y in p.chars())
+    for y in p.chars():
+        if y.card.name == "Lexington - Small in Stature":
+            if len(p.hand) >= 3 and not angela:
+                y.flags["cant_ready"] = True
+            else:
+                y.flags.pop("cant_ready", None)
     if p.t.get("chars_played", 0) >= 2:
         for x in p.chars():
             if x.card.name == "Nick Wilde - Toy Drive Officer":

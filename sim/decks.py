@@ -1407,3 +1407,66 @@ DECKS["my_aggro_lilo"] = {"name": "黄鋼アグロ（カルホーン版＋リロ
 4 Pudge - Controls the Weather
 """}
 CONFIG["my_aggro_lilo"] = CONFIG["my_aggro_calhoun"]
+
+DECKS["ss_aggro_boston"] = {"name": "サファイア／スティール アグロ（ぼすとん選手・セットチャンピオンシップ優勝）", "pair": "sapphire,steel", "source": "最新デッキ情報局 Vol.41", "list_text": """
+4 Pawpsicle
+4 Fortisphere
+4 Mr. Smee - Bumbling Mate
+4 Toulouse - Rough and Tumble
+4 Doc - Bold Knight
+4 Flash - Efficient Clerk
+4 Belle - Apprentice Inventor
+3 Alice - Savvy Sailor
+4 Pete - Games Referee
+3 Lexington - Small in Stature
+2 Angela - Night Warrior
+4 Woolter & Jesse - Bellwether's Henchmen
+4 Strength of a Raging Fire
+4 Let the Storm Rage On
+4 The Headless Horseman - Relentless Spirit
+4 McDuck Manor - Scrooge's Mansion
+"""}
+CONFIG["ss_aggro_boston"] = {"keep": {"Pawpsicle", "Fortisphere", "Belle - Apprentice Inventor", "Mr. Smee - Bumbling Mate", "Flash - Efficient Clerk", "Toulouse - Rough and Tumble", "Doc - Bold Knight"}, "never_ink": {"Alice - Savvy Sailor"}, "ink_cap": 6}
+DECKS["ss_ink_soraya"] = {"name": "サファイア／スティール インクブースト（そらやさん選手・セットチャンピオンシップ優勝）", "pair": "sapphire,steel", "source": "最新デッキ情報局 Vol.41", "list_text": """
+4 Pawpsicle
+4 Fortisphere
+2 The Robot Queen
+4 Tipo - Growing Son
+4 Sail the Azurite Sea
+1 Inkrunner
+4 Belle - Apprentice Inventor
+4 Three Arrows
+2 Let the Storm Rage On
+4 Merryweather - Feisty Fairy
+4 Cinderella - Dream Come True
+4 Ariel - Collector of Oddities
+4 Merida - Formidable Archer
+3 Grab Your Sword
+1 Merlin's Carpetbag
+4 Tamatoa - Happy as a Clam
+3 Tinker Bell - Giant Fairy
+3 Cinderella - Unintentional Icon
+1 Lucky Dime
+"""}
+CONFIG["ss_ink_soraya"] = {"keep": {"Tipo - Growing Son", "Sail the Azurite Sea", "Pawpsicle", "Fortisphere", "Belle - Apprentice Inventor", "Merryweather - Feisty Fairy"}, "never_ink": {"Merida - Formidable Archer", "Cinderella - Dream Come True"}, "ink_cap": 9}
+DECKS["my_aggro_dale"] = {"name": "黄鋼アグロ（リロ雪・パッジ・デール2）", "pair": "amber,steel", "source": "ユーザー案（デール2枚）", "list_text": """
+4 Stitch - Protector of Frogs
+4 Mickey Mouse - Best in Town
+3 Lilo - Bundled Up
+2 Rex - Protective Dinosaur
+2 Monterey Jack - Hypnotized by Cheese
+4 Mike Wazowski - Heroic Climber
+4 Grandmother Willow - Ancient Advisor
+2 Keep the Ancient Ways
+3 Flash - Efficient Clerk
+4 Toulouse - Rough and Tumble
+4 Strength of a Raging Fire
+4 Pete - Games Referee
+2 Woolter & Jesse - Bellwether's Henchmen
+4 Lilo & Stitch - Fun-Loving Friends
+4 Calhoun - Marine Sergeant
+4 Lilo - Snow Artist
+4 Pudge - Controls the Weather
+2 Dale - Ready for His Shot
+"""}
+CONFIG["my_aggro_dale"] = CONFIG["my_aggro_calhoun"]
