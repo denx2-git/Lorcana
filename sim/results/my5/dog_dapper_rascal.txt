@@ -1,0 +1,4 @@
+my_dog_b3 T0.txt 今の環境（重み付け）59.4 ss_aggro_boston:31 ss_ink_soraya:62 es_antisong1:56 es_antisong2:56 ae_royal_ccq:63 ar-sugar:81 my_sugar_m4:72 rs-basil:71 rs-inkrunner:78 amr-evasive:52
+my_dog_b3 T_NL.txt 今の環境（重み付け）59.2 ss_aggro_boston:31 ss_ink_soraya:62 es_antisong1:53 es_antisong2:53 ae_royal_ccq:62 ar-sugar:84 my_sugar_m4:70 rs-basil:71 rs-inkrunner:77 amr-evasive:57
+my_dog_b3 T_CH.txt 今の環境（重み付け）57.9 ss_aggro_boston:31 ss_ink_soraya:57 es_antisong1:56 es_antisong2:54 ae_royal_ccq:67 ar-sugar:81 my_sugar_m4:70 rs-basil:67 rs-inkrunner:73 amr-evasive:47
+my_dog_b3 T_MK.txt 今の環境（重み付け）61.5 ss_aggro_boston:31 ss_ink_soraya:63 es_antisong1:55 es_antisong2:57 ae_royal_ccq:70 ar-sugar:83 my_sugar_m4:74 rs-basil:78 rs-inkrunner:75 amr-evasive:58
