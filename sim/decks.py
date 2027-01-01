@@ -1511,3 +1511,26 @@ DECKS["my_aggro_final"] = {"name": "黄鋼アグロ 最終（デール4・ナマ
 1 Namaari - Single-Minded Rival
 """}
 CONFIG["my_aggro_final"] = CONFIG["my_aggro_calhoun"]
+DECKS["my_dog_ccq"] = {"name": "黄緑ドッグ CCQ東京用（女王2・デール2・ちょいワル犬2）", "pair": "amber,emerald", "source": "18パターン＋検証ラウンドで最良（63.8%）", "list_text": """
+4 Kida - Atlantean
+4 Aurora - Holding Court
+4 Lady - Decisive Dog
+1 Bobby Zimuruski - Spray Cheese Kid
+2 Mickey Mouse - Best in Town
+2 Lady - Relaxed and Rested
+4 Ursula - Deceiver
+4 Tramp - Enterprising Dog
+4 Grandmother Willow - Ancient Advisor
+4 Nani - Stage Manager
+4 Elinor - Renowned Diplomat
+4 Kida - Protector of Atlantis
+4 Lady - Miss Park Avenue
+4 Tramp - Street-Smart Dog
+2 Under the Sea
+1 Finnick - Tiny Terror
+2 Chernabog - Evildoer
+2 Tramp - Dapper Rascal
+2 The Queen - Devious Disguise
+2 Dale - Ready for His Shot
+"""}
+CONFIG["my_dog_ccq"] = CONFIG["my_dog_b3"]

@@ -271,6 +271,8 @@ def lore(g, x):
     p = g.players[x.owner]
     o = g.opp(p)
     n = c.name
+    if n == "The Queen - Devious Disguise" and o.lore > p.lore:
+        v += 2
     if n == "Miguel Rivera - Street Musician" and song_in_discard(p):
         v += 1
     elif n == "Powerline - Megastar":
@@ -988,6 +990,11 @@ def on_play_char(g, p, x, target, extra):
         if ta:
             p.discard.remove(ta[0])
             p.hand.append(ta[0])
+    elif n == "The Queen - Devious Disguise":
+        # 相手が勝ちに近づきすぎない範囲で、引いて相手に2ロア（ロアで逆転されていればロア3になる）
+        if o.lore + 2 <= 15:
+            g.draw(p)
+            g.gain_lore(o, 2)
     elif n == "Lenny - Toy Binoculars":
         opp_discard_choice(g, p, o, lambda c: c.kind == "action")
     elif n == "Madam Mim - Fox":
